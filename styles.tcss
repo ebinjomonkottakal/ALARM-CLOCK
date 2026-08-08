@@ -1,0 +1,81 @@
+
+/* styles.tcss — Textual CSS for the Alarm Clock app */
+
+/* ------------------------------------------------------------------- */
+/* Global theme overrides
+/* ------------------------------------------------------------------- */
+
+Screen {
+    background: $surface;
+}
+
+Header {
+    background: $primary;
+    color: $text;
+    text-style: bold;
+}
+
+Footer {
+    background: $panel;
+}
+
+/* ------------------------------------------------------------------- */
+/* Command input area at the bottom
+/* ------------------------------------------------------------------- */
+
+#command-container {
+    height: auto;
+    padding: 1;
+    background: $panel;
+    border-top: solid $primary;
+}
+
+#command-label {
+    width: auto;
+    padding: 0 1;
+    color: $text-muted;
+}
+
+#command-input {
+    width: 100%;
+    border: none;
+}
+
+/* ------------------------------------------------------------------- */
+/* Status message bar
+/* ------------------------------------------------------------------- */
+
+#status-message {
+    height: 1;
+    padding: 0 1;
+    background: $panel;
+    color: $text;
+}
+
+/* ------------------------------------------------------------------- */
+/* Alarm table
+/* ------------------------------------------------------------------- */
+
+#alarm-table {
+    margin: 1 2;
+}
+
+/* ------------------------------------------------------------------- */
+/* Digital clock widget (most styling is inline in digital_clock.py,
+   but we can add global overrides here if needed)
+/* ------------------------------------------------------------------- */
+
+DigitalClock {
+    background: $surface;
+}
+
+/* ------------------------------------------------------------------- */
+/* Ringing modal (most styling inline in ringing_modal.py)
+/* ------------------------------------------------------------------- */
+
+RingingModal #title {
+    text-align: center;
+    text-style: bold blink;
+    color: $error;
+    padding-bottom: 1;
+}
